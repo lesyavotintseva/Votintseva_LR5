@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "t34bt0jrl7VAavunh_4p5"
+uri = "file://ОТЧЕТ.md"
+type = "text"
+title = "Отчёт по проекту Roboflow Web Quickstart"
