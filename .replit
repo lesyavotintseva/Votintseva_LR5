@@ -35,6 +35,7 @@ externalPort = 80
 
 [agent]
 expertMode = true
+stack = "BEST_EFFORT_FALLBACK"
 
 [workflows]
 runButton = "Project"
@@ -52,10 +53,10 @@ args = "Start application"
 name = "Start application"
 author = "agent"
 
+[workflows.workflow.metadata]
+outputType = "webview"
+
 [[workflows.workflow.tasks]]
 task = "shell.exec"
 args = "python3 main.py"
 waitForPort = 5000
-
-[workflows.workflow.metadata]
-outputType = "webview"
